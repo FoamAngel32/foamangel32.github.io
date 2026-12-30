@@ -15,7 +15,7 @@
         "Get yourself a coffee! (Stream intro song)":["live_intro.ogg", "audio/ogg"],
         "Outer Space":["outer_space.ogg", "audio/ogg"],
         "Christmas Morning":["christmas_morning.ogg", "audio/ogg"],
-        "Dream Garedn":["garden.ogg", "audio/ogg"]
+        "Dream Garden":["garden.ogg", "audio/ogg"]
     },
     "o":[
         "Counter-Clockwise Tower",
@@ -33,6 +33,6 @@
         "Get yourself a coffee! (Stream intro song)",
         "Outer Space",
         "Christmas Morning",
-        "Dream Garedn"
+        "Dream Garden"
     ]
 }
